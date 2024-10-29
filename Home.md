@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/giak/dam-dashboard/refs/heads/main/docs/assets/rxjs.jpg)
+
 # Intégration de RxJS dans une Application Vue.js : Retour d'Expérience sur un Système de Gestion Hydraulique 🌊
 
 ## Introduction
