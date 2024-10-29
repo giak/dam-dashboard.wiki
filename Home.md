@@ -183,7 +183,7 @@ Notre application suit une architecture Clean Architecture, optimisée pour les 
 
 L'architecture est organisée en couches distinctes, chacune ayant une responsabilité spécifique :
 
-![](/home/giak/Work/dam-dashboard/docs/architecture_onion.svg)
+![](/docs/assets/architecture_onion.svg)
 
 ##### Couche Présentation (UI) 🎨
 
@@ -253,7 +253,7 @@ Cette architecture assure :
 
 Les données circulent de manière unidirectionnelle :
 
-![](/home/giak/Work/dam-dashboard/docs/architecture_onion_flux.svg)
+![](/docs/assets/architecture_onion_flux.svg)
 
 1. **Sources de Données** → **Services** 📊
    - Données brutes des capteurs
@@ -283,7 +283,7 @@ RxJS joue un rôle central dans notre application de gestion hydraulique. Il gè
 
 #### 2.1 Observables et Subjects 🎯
 
-![](/home/giak/Work/dam-dashboard/docs/observable_subject.svg)
+![](/docs/assets/observable_subject.svg)
 
 ##### Observable : Le Bloc de Base 🧱
 
@@ -905,7 +905,7 @@ Ce diagramme montre :
 
 ###### Patterns de Gestion d'Erreur et Cleanup
 
-![](/home/giak/Work/dam-dashboard/docs/patterns.svg)
+![](/docs/assets/patterns.svg)
 
 ###### 1. Pattern de Retry avec Backoff Exponentiel
 
@@ -1553,7 +1553,7 @@ Dans cet exemple, la valeur 80 est détectée comme une anomalie car elle dévie
 
 Les Schedulers RxJS sont essentiels pour contrôler la concurrence et optimiser les performances dans notre application.
 
-![](/home/giak/Work/dam-dashboard/docs/schedulers.svg)
+![](/docs/assets/schedulers.svg)
 
 #### asyncScheduler 🔄
 
@@ -1973,7 +1973,7 @@ Cette architecture en couches permet :
 
 Notre application implémente rigoureusement les principes SOLID à travers son architecture RxJS.
 
-![](/home/giak/Work/dam-dashboard/docs/SOLID_meteo.svg)
+![](/docs/assets/SOLID_meteo.svg)
 
 #### Single Responsibility Principle (SRP) 🎯
 
@@ -2212,7 +2212,7 @@ En résumé, le DIP est un principe fondamental qui favorise un code plus flexib
 
 Pour optimiser les performances, nous utilisons plusieurs techniques de RxJS :
 
-![](/home/giak/Work/dam-dashboard/docs/optimisation.svg)
+![](/docs/assets/optimisation.svg)
 
 #### Buffering et Debouncing ⚡
 
@@ -2355,7 +2355,7 @@ const memoizedCalculateTotalWaterVolume = (() => {
 - Risque de fuites mémoire si mal implémenté
 - Complexité accrue pour la gestion du cache
 
-![](/home/giak/Work/dam-dashboard/docs/technique_optimisation.svg)
+![](/docs/assets/technique_optimisation.svg)
 
 ### 3.4 Gestion des erreurs 🛡️
 
@@ -2546,13 +2546,13 @@ Ce diagramme illustre :
 - Peut masquer certains contextes d'erreur spécifiques
 - Nécessite une bonne conception initiale
 
-![](/home/giak/Work/dam-dashboard/docs/errors.svg)
+![](/docs/assets/errors.svg)
 
 ### 3.5 Gestion des Erreurs dans l'Interface Utilisateur 🖥️
 
 La gestion des erreurs ne se limite pas au backend, mais s'étend jusqu'à l'interface utilisateur avec des composants dédiés.
 
-![](/home/giak/Work/dam-dashboard/docs/errors_ui.svg)
+![](/docs/assets/errors_ui.svg)
 
 #### Notification des Erreurs
 
@@ -2632,7 +2632,7 @@ Cette implémentation offre :
 
 ### 4.1 Tests Unitaires avec RxJS 🎯
 
-![](/home/giak/Work/dam-dashboard/docs/test_unitaire.svg)
+![](/docs/assets/test_unitaire.svg)
 
 #### TestScheduler
 
@@ -2780,7 +2780,7 @@ Le diagramme met en évidence comment BehaviorSubject maintient l'état et comme
 
 ### 4.2 Tests d'Intégration 🔄
 
-![](/home/giak/Work/dam-dashboard/docs/test_integration.svg)
+![](/docs/assets/test_integration.svg)
 
 #### Tests de Flux de Données
 
@@ -2812,7 +2812,7 @@ describe('DamService', () => {
 
 ### 4.3 Monitoring des Performances 📊
 
-![](/home/giak/Work/dam-dashboard/docs/performance.svg)
+![](/docs/assets/performance.svg)
 
 #### Métriques RxJS
 
@@ -2873,7 +2873,7 @@ function createPerformanceMonitor<T>(source$: Observable<T>) {
 
 ### 4.4 Outils de debugging 🛠️
 
-![](/home/giak/Work/dam-dashboard/docs/debugging_tools.svg)
+![](/docs/assets/debugging_tools.svg)
 
 
 
@@ -2986,7 +2986,7 @@ const weatherData$ = weatherData.pipe(
 - Peut générer beaucoup de logs
 - Nécessite une configuration appropriée
 
-![](/home/giak/Work/dam-dashboard/docs/log_simple.svg)
+![](/docs/assets/log_simple.svg)
 
 #### Logging Détaillé 📝
 
@@ -3042,7 +3042,7 @@ const createDebugOperator = <T>(context: string, level: LogLevel = 'debug') => {
 - Gestion de grands volumes de logs
 - Configuration complexe en production
 
-![](/home/giak/Work/dam-dashboard/docs/log_detaille.svg)
+![](/docs/assets/log_detaille.svg)
 
 #### Debug Operators 🔍
 
@@ -3176,7 +3176,7 @@ Ce diagramme illustre :
 - Risque d'oubli en production
 - Nécessite une bonne gestion des environnements
 
-![](/home/giak/Work/dam-dashboard/docs/debug_operator.svg)
+![](/docs/assets/debug_operator.svg)
 
 ### 4.5 Tests des Composants Vue.js avec RxJS 🧪
 
@@ -3434,7 +3434,7 @@ Ces tests assurent que nos composants Vue.js interagissent correctement avec les
 
 Le composant WaterSystemDashboard.vue représente un élément architectural crucial dans notre application. Il agit comme le point de convergence entre la logique métier (use cases) et la couche de présentation, illustrant parfaitement l'intégration entre RxJS et Vue.js.
 
-![](/home/giak/Work/dam-dashboard/docs/waterSystemDashboard.svg)
+![](/docs/assets/waterSystemDashboard.svg)
 
 ### Rôle Stratégique 🔑
 Ce composant :
@@ -3617,7 +3617,7 @@ Cette architecture combine efficacement RxJS et Vue.js, créant un système robu
 
 Les BehaviorSubjects représentent un type spécial d'Observable dans RxJS, particulièrement adapté à la gestion d'état et aux données en temps réel. Contrairement aux Subjects classiques, ils maintiennent et émettent leur dernière valeur aux nouveaux abonnés.
 
-![](/home/giak/Work/dam-dashboard/docs/behaviorSubjectMeteo.svg)
+![](/docs/assets/behaviorSubjectMeteo.svg)
 
 #### Caractéristiques Fondamentales 🎯
 - Conserve toujours une valeur courante
@@ -4246,6 +4246,3 @@ Il est important de noter que la rédaction d'un tel article n'aurait pas été 
 
 Les solutions présentées ici ne sont pas théoriques - elles ont été forgées par itérations sur un gros projet, affinées par l'expérience, et validées par la production.
 Cependant, elles ne constituent pas un modèle universel, mais plutôt une source d'inspiration pour vos propres architectures.
-
-
-
