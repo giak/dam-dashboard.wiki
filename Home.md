@@ -86,7 +86,7 @@ Notre application de gestion des systèmes hydrauliques s'appuie sur un stack te
 
 2. **Périmètre Backend** 🔧
    - L'application originale s'appuie sur une architecture backend la plus simple possible :
-     - Node.js/Express pour le serveur
+     - Node.js/Fastify pour le serveur
      - MongoDB pour la persistance
      - Server-Sent Events pour les flux temps réel
      - Socket.IO pour la communication bidirectionnelle
