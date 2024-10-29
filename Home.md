@@ -183,7 +183,9 @@ Notre application suit une architecture Clean Architecture, optimisée pour les 
 
 L'architecture est organisée en couches distinctes, chacune ayant une responsabilité spécifique :
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetsarchitecture_onion.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/SOLID_meteo.svg)
+
+
 
 ##### Couche Présentation (UI) 🎨
 
@@ -253,7 +255,7 @@ Cette architecture assure :
 
 Les données circulent de manière unidirectionnelle :
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetsarchitecture_onion_flux.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/architecture_onion_flux.svg)
 
 1. **Sources de Données** → **Services** 📊
    - Données brutes des capteurs
@@ -283,7 +285,7 @@ RxJS joue un rôle central dans notre application de gestion hydraulique. Il gè
 
 #### 2.1 Observables et Subjects 🎯
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetsobservable_subject.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/observable_subject.svg)
 
 ##### Observable : Le Bloc de Base 🧱
 
@@ -905,7 +907,7 @@ Ce diagramme montre :
 
 ###### Patterns de Gestion d'Erreur et Cleanup
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetspatterns.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/patterns.svg)
 
 ###### 1. Pattern de Retry avec Backoff Exponentiel
 
@@ -1553,7 +1555,7 @@ Dans cet exemple, la valeur 80 est détectée comme une anomalie car elle dévie
 
 Les Schedulers RxJS sont essentiels pour contrôler la concurrence et optimiser les performances dans notre application.
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetsschedulers.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/schedulers.svg)
 
 #### asyncScheduler 🔄
 
@@ -1973,7 +1975,7 @@ Cette architecture en couches permet :
 
 Notre application implémente rigoureusement les principes SOLID à travers son architecture RxJS.
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetsSOLID_meteo.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/SOLID_meteo.svg)
 
 #### Single Responsibility Principle (SRP) 🎯
 
@@ -2212,7 +2214,7 @@ En résumé, le DIP est un principe fondamental qui favorise un code plus flexib
 
 Pour optimiser les performances, nous utilisons plusieurs techniques de RxJS :
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetsoptimisation.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/optimisation.svg)
 
 #### Buffering et Debouncing ⚡
 
@@ -2355,7 +2357,7 @@ const memoizedCalculateTotalWaterVolume = (() => {
 - Risque de fuites mémoire si mal implémenté
 - Complexité accrue pour la gestion du cache
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetstechnique_optimisation.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/technique_optimisation.svg)
 
 ### 3.4 Gestion des erreurs 🛡️
 
@@ -2546,13 +2548,13 @@ Ce diagramme illustre :
 - Peut masquer certains contextes d'erreur spécifiques
 - Nécessite une bonne conception initiale
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetserrors.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/errors.svg)
 
 ### 3.5 Gestion des Erreurs dans l'Interface Utilisateur 🖥️
 
 La gestion des erreurs ne se limite pas au backend, mais s'étend jusqu'à l'interface utilisateur avec des composants dédiés.
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetserrors_ui.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/errors_ui.svg)
 
 #### Notification des Erreurs
 
@@ -2632,7 +2634,7 @@ Cette implémentation offre :
 
 ### 4.1 Tests Unitaires avec RxJS 🎯
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetstest_unitaire.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/test_unitaire.svg)
 
 #### TestScheduler
 
@@ -2780,7 +2782,7 @@ Le diagramme met en évidence comment BehaviorSubject maintient l'état et comme
 
 ### 4.2 Tests d'Intégration 🔄
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetstest_integration.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/test_integration.svg)
 
 #### Tests de Flux de Données
 
@@ -2812,7 +2814,7 @@ describe('DamService', () => {
 
 ### 4.3 Monitoring des Performances 📊
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetsperformance.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/performance.svg)
 
 #### Métriques RxJS
 
@@ -2873,7 +2875,7 @@ function createPerformanceMonitor<T>(source$: Observable<T>) {
 
 ### 4.4 Outils de debugging 🛠️
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetsdebugging_tools.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/debugging_tools.svg)
 
 
 
@@ -2986,7 +2988,7 @@ const weatherData$ = weatherData.pipe(
 - Peut générer beaucoup de logs
 - Nécessite une configuration appropriée
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetslog_simple.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/log_simple.svg)
 
 #### Logging Détaillé 📝
 
@@ -3042,7 +3044,7 @@ const createDebugOperator = <T>(context: string, level: LogLevel = 'debug') => {
 - Gestion de grands volumes de logs
 - Configuration complexe en production
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetslog_detaille.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/log_detaille.svg)
 
 #### Debug Operators 🔍
 
@@ -3176,7 +3178,7 @@ Ce diagramme illustre :
 - Risque d'oubli en production
 - Nécessite une bonne gestion des environnements
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetsdebug_operator.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/debug_operator.svg)
 
 ### 4.5 Tests des Composants Vue.js avec RxJS 🧪
 
@@ -3434,7 +3436,7 @@ Ces tests assurent que nos composants Vue.js interagissent correctement avec les
 
 Le composant WaterSystemDashboard.vue représente un élément architectural crucial dans notre application. Il agit comme le point de convergence entre la logique métier (use cases) et la couche de présentation, illustrant parfaitement l'intégration entre RxJS et Vue.js.
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetswaterSystemDashboard.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/waterSystemDashboard.svg)
 
 ### Rôle Stratégique 🔑
 Ce composant :
@@ -3617,7 +3619,7 @@ Cette architecture combine efficacement RxJS et Vue.js, créant un système robu
 
 Les BehaviorSubjects représentent un type spécial d'Observable dans RxJS, particulièrement adapté à la gestion d'état et aux données en temps réel. Contrairement aux Subjects classiques, ils maintiennent et émettent leur dernière valeur aux nouveaux abonnés.
 
-![](https://github.com/giak/dam-dashboard/tree/main/docs/assetsbehaviorSubjectMeteo.svg)
+![](https://raw.githubusercontent.com/giak/dam-dashboard/264ae70b68b94cb0d21da229f61afb66eff3404e/docs/assets/behaviorSubjectMeteo.svg)
 
 #### Caractéristiques Fondamentales 🎯
 - Conserve toujours une valeur courante
